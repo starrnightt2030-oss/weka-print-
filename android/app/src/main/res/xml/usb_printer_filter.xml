@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- USB printer class (7). Printers that report the class on the interface are still found by the app. -->
+    <usb-device class="7" />
+    <usb-device class="0" />
+</resources>
